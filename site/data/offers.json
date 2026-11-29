@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:59:34+00:00",
+  "generated_at": "2026-11-29T07:23:46+00:00",
   "offers": [
     {
       "title": "512MB Standard VPS",
@@ -19,8 +19,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "1GB Standard VPS",
@@ -40,8 +40,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "2GB Standard VPS",
@@ -61,8 +61,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "3GB Standard VPS",
@@ -82,8 +82,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "4GB Standard VPS",
@@ -103,8 +103,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "6GB Standard VPS",
@@ -124,8 +124,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "8GB Standard VPS",
@@ -145,8 +145,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "16GB Standard VPS",
@@ -166,8 +166,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "2GB Premium VPS",
@@ -187,8 +187,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "4GB Premium VPS",
@@ -208,8 +208,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "6GB Premium VPS",
@@ -229,8 +229,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "8GB Premium VPS",
@@ -250,8 +250,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "16GB Premium VPS",
@@ -271,8 +271,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "32GB Premium VPS",
@@ -292,8 +292,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "512MB Storage VPS",
@@ -313,8 +313,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "1GB Storage VPS",
@@ -334,8 +334,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "2GB Storage VPS",
@@ -355,8 +355,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "3GB Storage VPS",
@@ -376,8 +376,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "4GB Storage VPS",
@@ -397,8 +397,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "8GB Storage VPS",
@@ -418,8 +418,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "12GB Storage VPS",
@@ -439,8 +439,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "1GB Lite VPS (IPv6 Only)",
@@ -461,8 +461,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "2GB Lite VPS (IPv6 Only)",
@@ -483,8 +483,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://ramnode.com/pricing/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "title": "SSD VPS 1",
@@ -509,8 +509,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "SSD VPS 2",
@@ -535,8 +535,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "SSD VPS 3",
@@ -561,8 +561,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "SSD VPS 4",
@@ -587,8 +587,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "SSD VPS 5",
@@ -613,8 +613,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "SSD VPS 6",
@@ -639,8 +639,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://cloudcone.com/vps/",
-      "fetched_at": "2026-11-28T19:59:32+00:00",
-      "source_sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "fetched_at": "2026-11-29T07:23:44+00:00",
+      "source_sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "title": "4GB Linux VPS",
@@ -660,8 +660,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "6GB Linux VPS",
@@ -681,8 +681,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "12GB Linux VPS",
@@ -702,8 +702,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "18GB Linux VPS",
@@ -723,8 +723,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "24GB Linux VPS",
@@ -744,8 +744,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "30GB Linux VPS",
@@ -765,8 +765,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "36GB Linux VPS",
@@ -786,8 +786,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "72GB Linux VPS",
@@ -807,8 +807,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "108GB Linux VPS",
@@ -828,8 +828,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "144GB Linux VPS",
@@ -849,8 +849,8 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     },
     {
       "title": "288GB Linux VPS",
@@ -870,15 +870,15 @@
       "currency": "USD",
       "kind": "regular",
       "source_url": "https://vpsdime.com/linux-vps",
-      "fetched_at": "2026-11-28T19:59:34+00:00",
-      "source_sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "fetched_at": "2026-11-29T07:23:46+00:00",
+      "source_sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     }
   ],
   "sources": [
     {
       "provider": "RackNerd",
       "source_url": "https://www.racknerd.com/specials/",
-      "attempted_at": "2026-11-28T19:59:29+00:00",
+      "attempted_at": "2026-11-29T07:23:41+00:00",
       "status": "error",
       "count": 0,
       "error": "RackNerd pricing layout changed"
@@ -886,31 +886,31 @@
     {
       "provider": "RamNode",
       "source_url": "https://ramnode.com/pricing/",
-      "attempted_at": "2026-11-28T19:59:32+00:00",
+      "attempted_at": "2026-11-29T07:23:44+00:00",
       "status": "ok",
       "count": 23,
-      "sha256": "6a9fe1720cc2d64a497e8d879fe6ec744df71024f8eb29fe7557e4d7b87fc599"
+      "sha256": "ff6c9eaf80eb3c8b90e942f52ef2d82c2a941555d54f6f6e5abd3cbf06a3800b"
     },
     {
       "provider": "GreenCloud",
       "source_url": "https://greencloudvps.com/billing/store/premium-kvm-sale",
-      "attempted_at": "2026-11-28T19:59:32+00:00",
+      "attempted_at": "2026-11-29T07:23:44+00:00",
       "status": "error",
       "count": 0,
-      "error": "No offers parsed; source needs review"
+      "error": "Unusable robots.txt"
     },
     {
       "provider": "CloudCone",
       "source_url": "https://cloudcone.com/vps/",
-      "attempted_at": "2026-11-28T19:59:32+00:00",
+      "attempted_at": "2026-11-29T07:23:44+00:00",
       "status": "ok",
       "count": 6,
-      "sha256": "25d760f6baa6fe9de7942521501eb707ed2af3c23e91668dda96edf5d7ba9723"
+      "sha256": "ccf2bfd4565761d945c90734fa3aa218132f959ce74c6d7b5b5abd727c218352"
     },
     {
       "provider": "ServaRica",
       "source_url": "https://servarica.com/browse/",
-      "attempted_at": "2026-11-28T19:59:33+00:00",
+      "attempted_at": "2026-11-29T07:23:46+00:00",
       "status": "error",
       "count": 0,
       "error": "No offers parsed; source needs review"
@@ -918,10 +918,10 @@
     {
       "provider": "VPSDime",
       "source_url": "https://vpsdime.com/linux-vps",
-      "attempted_at": "2026-11-28T19:59:34+00:00",
+      "attempted_at": "2026-11-29T07:23:46+00:00",
       "status": "ok",
       "count": 11,
-      "sha256": "57181db5603fdcd78c73bd6bdb6688c0d99303265b87723b505fa4a3d20c2621"
+      "sha256": "7210b1fe12294afde6ee8565d109a15c6c0ac6e4dd89d5598e1bf6891713fc79"
     }
   ]
 }
